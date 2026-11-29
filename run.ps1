@@ -13,7 +13,7 @@ $AppVersion     = "4.0"
 $SiteUrl        = "techfontes.com.br"
 # ---------------------------------------
 
-$RepoZipUrl = "https://github.com/Neanderthal86/tf-toolkit/archive/refs/heads/main.zip"
+$RepoZipUrl = "https://github.com/Tech-Fontes/tf-toolkit/archive/refs/heads/main.zip"
 $ShortUrl   = "https://techfontes.com.br/p"
 $InstallDir = "C:\ProgramData\TechFontes\TF-Toolkit"
 

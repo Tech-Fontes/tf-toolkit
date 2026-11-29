@@ -12,7 +12,7 @@
 # ---------------------------------------------------------------------------
 
 function Get-TFToolkitRepository {
-    return "Neanderthal86/tf-toolkit"
+    return "Tech-Fontes/tf-toolkit"
 }
 
 

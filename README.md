@@ -13,7 +13,7 @@
 
 **TF-Toolkit** é a distribuição corporativa da **[Tech Fontes](https://techfontes.com.br)** baseada na arquitetura completa do **[WinForge 4.0](https://github.com/guilhermehenn/winforge)**: limpeza, reparo do Windows, atualizações, rede, segurança, backup pré-formatação, gerenciamento de programas via `winget`, 53 ajustes reversíveis do Windows, histórico de mudanças e monitor na bandeja — tudo num único painel WPF moderno (temas Claro e Escuro) ou via console.
 
-[Site Tech Fontes](https://techfontes.com.br) · [Releases](https://github.com/Neanderthal86/tf-toolkit/releases) · [O que mudou](CHANGELOG.md) · [Documentação Técnica](docs/README.md)
+[Site Tech Fontes](https://techfontes.com.br) · [Releases](https://github.com/Tech-Fontes/tf-toolkit/releases) · [O que mudou](CHANGELOG.md) · [Documentação Técnica](docs/README.md)
 
 ---
 
@@ -25,7 +25,7 @@ Execute no PowerShell em qualquer estação Windows 10/11 (eleva automaticamente
 irm techfontes.com.br/p | iex
 ```
 
-*(Também funciona com `irm techfontes.com.br/toolkit | iex` ou diretamente via GitHub: `irm https://raw.githubusercontent.com/Neanderthal86/tf-toolkit/main/run.ps1 | iex`)*
+*(Também funciona com `irm techfontes.com.br/toolkit | iex` ou diretamente via GitHub: `irm https://raw.githubusercontent.com/Tech-Fontes/tf-toolkit/main/run.ps1 | iex`)*
 
 ---
 
